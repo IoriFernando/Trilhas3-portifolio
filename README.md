@@ -2,9 +2,12 @@
 
 > Rascunho. Portfólio de projetos feitos no Programa Trilhas Inova 3 (Edital SECTI/FAPEMA nº 06/2026) para o **Banco de Talentos** do programa (item 6.5.5).
 
+**Acesse o portfólio:** [trilhas3portifolio.vercel.app](https://trilhas3portifolio.vercel.app)
+
 ## Sobre mim
-_Nome · cidade/MA · contato (e-mail, LinkedIn, GitHub)_
-_2 a 3 linhas: quem sou, o que busco e onde quero atuar com automação._
+**Iori Fernando** · São Luís/MA · _contato (e-mail, LinkedIn, GitHub)_
+
+Engenheiro de computação em formação, entusiasta em automações.
 
 ## Competências
 | Área | Ferramentas e técnicas |
@@ -17,11 +20,10 @@ _2 a 3 linhas: quem sou, o que busco e onde quero atuar com automação._
 | Interpessoais | Trabalho em equipe, comunicação, resolução de problemas |
 
 ## Projetos
-| # | Projeto | Problema → Solução | Ferramentas | Links |
-|---|---|---|---|---|
-| 1 | [Liberação de colaborador para nova obra](portifolio/src/conteudo.ts) | Lead time de 26h34min, com 17h46min parado esperando validação → aviso automático quando o status muda | VSM, 5 Porquês, Make, Sheets, Gmail | [Vídeo](https://youtu.be/X61n_wPJz3g) |
-| 2 | [Hamburgueria em Araioses](portifolio/src/conteudo.ts) | Pedidos desorganizados e rotas ruins → triagem automática e motoboy definido por região | Make (2 cenários), HTTP, Webhook, Sheets | [Canva](https://canva.link/4dmvyxhegffpp8q) · Vídeo |
-| 3 | _Projeto do Curso 3 (app + IA)_ | _a definir_ | _Apps, IA generativa_ | _ |
+| # | Projeto | Problema → Solução | Ferramentas |
+|---|---|---|---|
+| 1 | [Liberação de colaborador para nova obra](portifolio/src/conteudo.ts) | Lead time de 26h34min, com 17h46min parado esperando validação → aviso automático quando o status muda | VSM, 5 Porquês, Make, Sheets, Gmail |
+| 2 | [Hamburgueria em Araioses](portifolio/src/conteudo.ts) | Pedidos desorganizados e rotas ruins → triagem automática e motoboy definido por região | Make (2 cenários), HTTP, Webhook, Sheets |
 
 Modelo para cada projeto (baseado no Anexo V do edital): **Contexto → Evidências/dados → Solução → Resultado → Demonstração (vídeo)**.
 
@@ -52,9 +54,3 @@ npm run dev   # http://localhost:3000
 - [contexto/cursos/03-curso-3-apps-e-ia-generativa.md](contexto/cursos/03-curso-3-apps-e-ia-generativa.md)
 - [contexto/desafios/](contexto/desafios/): enunciados dos desafios
 
-## Pendências
-- [ ] Preencher "Sobre mim" e os contatos
-- [ ] Desafio 02: vídeo, resumo, nomes da dupla, mapa TO-BE e prints
-- [ ] Definir o projeto do Curso 3
-- [ ] Desafio 01: medir o lead time depois da automação
-- [ ] Atualizar o currículo para o Banco de Talentos
