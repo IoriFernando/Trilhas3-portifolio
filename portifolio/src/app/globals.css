@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* =====================================================================
+   IDENTIDADE VISUAL
+   - Tinta: azul-petróleo quase preto, para fundos escuros e textos fortes
+   - Marca: verde-petróleo (teal), cor principal de ação e links
+   - Destaque: âmbar, só sobre fundo escuro (contraste AA garantido)
+   - Papel: off-white quente, fundo geral da página
+   Tipografia: Space Grotesk (títulos), Inter (texto), JetBrains Mono (rótulos)
+   ===================================================================== */
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: var(--font-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "Cascadia Code", Consolas, monospace;
+}
+
+@theme {
+  --color-tinta: #0b1a24;
+  --color-tinta-2: #10283a;
+  --color-tinta-3: #1b3a50;
+  --color-papel: #f6f4ef;
+  --color-linha: #e3ded3;
+  --color-marca: #0f766e;
+  --color-marca-escura: #0b5d57;
+  --color-marca-clara: #ccebe6;
+  --color-destaque: #fbbf24;
+  --color-destaque-suave: #fef3c7;
+}
+
+html {
+  scroll-padding-top: 5rem; /* compensa o menu fixo ao navegar por âncoras */
+}
+
+body {
+  background: var(--color-papel);
+  color: var(--color-tinta);
+}
+
+::selection {
+  background: var(--color-destaque);
+  color: var(--color-tinta);
+}
+
+/* Foco visível e consistente para quem navega pelo teclado */
+:focus-visible {
+  outline: 3px solid var(--color-marca);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.no-escuro :focus-visible,
+.no-escuro:focus-visible {
+  outline-color: var(--color-destaque);
+}
+
+/* Grade de fundo do hero: lembra um diagrama de fluxo */
+.grade-fluxo {
+  background-image:
+    radial-gradient(60rem 30rem at 85% -10%, rgb(15 118 110 / 0.45), transparent 60%),
+    linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-size: auto, 40px 40px, 40px 40px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
