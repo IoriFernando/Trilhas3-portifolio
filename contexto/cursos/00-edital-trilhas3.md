@@ -1,6 +1,6 @@
 # Edital SECTI/FAPEMA nº 06/2026 — Programa Trilhas Inova 3
 
-> Resumo do `secti.pdf`, apenas com o que importa para o portfólio.
+> Resumo do `edital-sect-fapema-06_2026.pdf`, apenas com o que importa para o portfólio.
 
 ## Programa
 - Governo do Maranhão — SECTI em parceria com a FAPEMA, programa "Inova Maranhão".
